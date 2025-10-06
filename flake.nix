@@ -13,7 +13,7 @@
         { pkgs, ... }:
         {
           devShells.default = pkgs.mkShell {
-            name = "Web Scrapper";
+            name = "Scrape Master";
 
             venvDir = ".venv";
 
